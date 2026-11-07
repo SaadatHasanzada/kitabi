@@ -11,7 +11,7 @@ export function Logo() {
         src={logo}
         width={72}
         height={80}
-        alt="Logo"
+        alt=""
       />
       <span className="font-logo text-brand text-3xl desktop:text-4xl">
         kitabi

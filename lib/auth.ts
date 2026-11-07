@@ -8,6 +8,8 @@ import { redirect } from "@/i18n/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { getFirstLetterUppercase } from "@/lib/utils";
 
+import "server-only";
+
 export interface UserProfile {
   displayName?: string;
   email?: string;

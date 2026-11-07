@@ -1,4 +1,5 @@
 import { AccountMenu } from "@/components/layout/account-menu";
+import { AccountSheet } from "@/components/layout/account-sheet";
 import { LocaleSwitcher } from "@/components/layout/locale-switcher";
 import { Logo } from "@/components/layout/logo";
 import { MobileTabBar } from "@/components/layout/mobile-tab-bar";
@@ -18,9 +19,14 @@ export async function SiteHeader() {
         <div className="flex gap-4 items-center">
           <LocaleSwitcher />
           {profile ? (
-            <div className="hidden md:block">
-              <AccountMenu {...profile} />
-            </div>
+            <>
+              <div className="hidden md:block">
+                <AccountMenu {...profile} />
+              </div>
+              <div className="md:hidden">
+                <AccountSheet {...profile} />
+              </div>
+            </>
           ) : (
             <SignInButton />
           )}
