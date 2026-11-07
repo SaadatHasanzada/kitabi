@@ -6,7 +6,9 @@ export default function AppLayout({
   return (
     <div className="flex flex-1 flex-col bg-background">
       <SiteHeader />
-      <main className="flex flex-1 flex-col">{children}</main>
+      <main className="flex flex-1 flex-col pb-[calc(88px+max(14px,env(safe-area-inset-bottom)))] md:pb-0">
+        {children}
+      </main>
     </div>
   );
 }
