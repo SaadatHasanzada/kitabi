@@ -5,9 +5,9 @@ import { useTranslations } from "next-intl";
 
 import { Check } from "lucide-react";
 
-import { AuthHeader } from "@/components/auth/auth-header";
 import { AuthStatus } from "@/components/auth/auth-status";
 import { UpdatePasswordForm } from "@/components/auth/update-password-form";
+import { SectionHeader } from "@/components/layout/section-header";
 import { buttonVariants } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 import { updatePassword } from "@/lib/actions/auth";
@@ -42,8 +42,9 @@ export function UpdatePasswordFlow() {
 
   return (
     <>
-      <AuthHeader
+      <SectionHeader
         size="lg"
+        namespace="Auth"
         eyebrow="almostBackOnShelf"
         title="chooseNewPassword"
         description="updatePasswordDescription"

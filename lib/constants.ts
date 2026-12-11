@@ -29,3 +29,6 @@ export const LOGIN_QUOTE_AUTHOR = "Clarissa Pinkola Estés";
 export const RESEND_COOLDOWN_SECONDS = 60;
 
 export const LINK_TYPES = new Set(["recovery", "signup"]);
+
+export const SECTION_PADDING_X = "px-4 md:px-10 desktop:px-14";
+export const SECTION_PADDING_Y = "py-4 md:py-6";

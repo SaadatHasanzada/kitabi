@@ -5,9 +5,9 @@ import { useTranslations } from "next-intl";
 
 import { Loader, MailCheck } from "lucide-react";
 
-import { AuthHeader } from "@/components/auth/auth-header";
 import { AuthStatus } from "@/components/auth/auth-status";
 import { ResetPasswordForm } from "@/components/auth/reset-password-form";
+import { SectionHeader } from "@/components/layout/section-header";
 import { Button } from "@/components/ui/button";
 import { resetPassword } from "@/lib/actions/auth";
 import { RESEND_COOLDOWN_SECONDS } from "@/lib/constants";
@@ -72,8 +72,9 @@ export function ResetPasswordFlow() {
 
   return (
     <>
-      <AuthHeader
+      <SectionHeader
         size="lg"
+        namespace="Auth"
         eyebrow="happensToEveryReader"
         title="forgotYourPassword"
         description="resetPasswordDescription"

@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { useTranslations } from "next-intl";
 
-import { AuthHeader } from "@/components/auth/auth-header";
+import { SectionHeader } from "@/components/layout/section-header";
 import { MutedText } from "@/components/ui/muted-text";
 import { cn } from "@/lib/utils";
 
@@ -29,16 +29,16 @@ export function AuthStatus({
     <div className="flex flex-col gap-3">
       <div
         className={cn(
-          "flex size-16  items-center justify-center rounded-full bg-secondary text-brand [&_svg]:size-7",
+          "flex size-16 items-center justify-center rounded-full bg-secondary text-brand [&_svg]:size-7",
           iconClassName,
         )}
       >
         {icon}
       </div>
-      <AuthHeader size="lg" {...header} />
+      <SectionHeader size="lg" namespace="Auth" {...header} />
       {hint && <MutedText size="sm">{t(hint)}</MutedText>}
       {children && (
-        <div className="flex flex-col desktop:flex-row gap-3 mt-6">
+        <div className="mt-6 flex flex-col gap-3 desktop:flex-row">
           {children}
         </div>
       )}

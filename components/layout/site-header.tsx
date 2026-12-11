@@ -4,6 +4,7 @@ import { LocaleSwitcher } from "@/components/layout/locale-switcher";
 import { Logo } from "@/components/layout/logo";
 import { MobileTabBar } from "@/components/layout/mobile-tab-bar";
 import { NavLinks } from "@/components/layout/nav-links";
+import { SectionWrapper } from "@/components/layout/section-wrapper";
 import { SignInButton } from "@/components/layout/sign-in-button";
 import { getAuthContext, getUserProfile } from "@/lib/auth";
 
@@ -12,7 +13,7 @@ export async function SiteHeader() {
   const profile = claims ? getUserProfile(claims, locale) : null;
 
   return (
-    <header className="w-full px-4 py-5 md:px-10 md:py-8 desktop:px-20">
+    <SectionWrapper as="header" className="w-full pt-8 md:pt-8">
       <nav className="flex items-center justify-between w-full gap-2 md:gap-8">
         <Logo />
         <NavLinks className="hidden md:flex gap-10" />
@@ -33,6 +34,6 @@ export async function SiteHeader() {
         </div>
       </nav>
       <MobileTabBar />
-    </header>
+    </SectionWrapper>
   );
 }
