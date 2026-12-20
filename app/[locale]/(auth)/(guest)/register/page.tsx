@@ -41,8 +41,8 @@ export default function Register() {
       </AuthPanel>
 
       <AuthPanel className="bg-secondary" variant="showcase">
-        <div className="absolute -bottom-25 -right-20 size-75 rounded-full bg-blob-sand desktop:-bottom-40 desktop:-right-30 desktop:size-125"></div>
-        <div className="absolute -left-10 -top-10 size-35 rounded-full bg-accent desktop:-left-12.5 desktop:-top-12.5 desktop:size-55"></div>
+        <div className="absolute -right-20 -bottom-25 size-75 rounded-full bg-blob-sand desktop:-right-30 desktop:-bottom-40 desktop:size-125"></div>
+        <div className="absolute -top-10 -left-10 size-35 rounded-full bg-accent desktop:-top-12.5 desktop:-left-12.5 desktop:size-55"></div>
         <RegisterBenefits />
       </AuthPanel>
     </>

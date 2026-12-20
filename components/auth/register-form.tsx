@@ -103,10 +103,10 @@ export function RegisterForm() {
       <Button
         type="submit"
         size="lg"
-        className="mt-6 w-full flex items-center"
+        className="mt-6 flex w-full items-center"
         disabled={isPending}
       >
-        {isPending && <Loader className="animate-spin size-5" />}
+        {isPending && <Loader className="size-5 animate-spin" />}
         {isPending ? t("creatingAccount") : t("createAccount")}
       </Button>
     </form>

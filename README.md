@@ -59,7 +59,7 @@ translation calls — `useTranslations` works on both sides of the boundary.
 ### One proxy, two jobs
 
 `proxy.ts` composes next-intl and Supabase into a single response: next-intl decides the
-rewrite or redirect, then `updateSession` writes the refreshed auth cookies onto *that*
+rewrite or redirect, then `updateSession` writes the refreshed auth cookies onto _that_
 response. Building a fresh `NextResponse.next()` — as Supabase's standalone example does —
 would discard the locale decision.
 
@@ -69,8 +69,8 @@ plain page load involves nothing else.
 ### No form or state library
 
 Server Actions plus `useActionState` cover submission, pending state, and errors, and the
-forms work before JavaScript loads. Zod validates inside the action and returns *message
-keys*, not text, so errors render translated like everything else. Server data lives in
+forms work before JavaScript loads. Zod validates inside the action and returns _message
+keys_, not text, so errors render translated like everything else. Server data lives in
 Server Components, so there's no client cache to manage.
 
 ### Open Library is the only API we store from
@@ -115,9 +115,9 @@ from `messages/`, never from the component itself.
 
 ## Scripts
 
-| Command | Does |
-|---|---|
-| `npm run dev` | Start the dev server |
+| Command         | Does                                                      |
+| --------------- | --------------------------------------------------------- |
+| `npm run dev`   | Start the dev server                                      |
 | `npm run build` | Production build — prerenders every route in every locale |
-| `npm run start` | Serve the production build |
-| `npm run lint` | ESLint |
+| `npm run start` | Serve the production build                                |
+| `npm run lint`  | ESLint                                                    |

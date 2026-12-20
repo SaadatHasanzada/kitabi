@@ -41,7 +41,7 @@ const coverClassName =
 
 export function BookStack({ className }: { readonly className?: string }) {
   return (
-    <div className={cn("flex items-end gap-4 mt-6", className)}>
+    <div className={cn("mt-6 flex items-end gap-4", className)}>
       {books.map((book) => (
         <div key={book.alt} className={cn(coverClassName, book.className)}>
           <Image

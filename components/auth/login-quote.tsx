@@ -10,7 +10,7 @@ export function LoginQuote() {
   return (
     <div className="relative">
       <figure className="mt-8">
-        <blockquote className="text-2xl font-bold leading-[1.24] tracking-[-0.01em] text-pretty text-accent-foreground desktop:text-[28px]">
+        <blockquote className="text-2xl leading-[1.24] font-bold tracking-[-0.01em] text-pretty text-accent-foreground desktop:text-[28px]">
           <p>
             {QUOTE_MARKS.open}
             {t("loginQuote")}

@@ -7,13 +7,13 @@ export function Logo() {
   return (
     <Link href="/" className="flex items-center">
       <Image
-        className="w-14 h-15 md:w-18 md:h-20 object-contain"
+        className="h-15 w-14 object-contain md:h-20 md:w-18"
         src={logo}
         width={72}
         height={80}
         alt=""
       />
-      <span className="font-logo text-brand text-3xl desktop:text-4xl">
+      <span className="font-logo text-3xl text-brand desktop:text-4xl">
         kitabi
       </span>
     </Link>

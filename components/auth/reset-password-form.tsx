@@ -45,10 +45,10 @@ export function ResetPasswordForm({
       <Button
         type="submit"
         size="lg"
-        className="mt-5 w-full flex items-center"
+        className="mt-5 flex w-full items-center"
         disabled={isPending}
       >
-        {isPending && <Loader className="animate-spin size-5" />}
+        {isPending && <Loader className="size-5 animate-spin" />}
         {isPending ? t("sendingResetLink") : t("sendResetLink")}
       </Button>
     </form>

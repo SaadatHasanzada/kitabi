@@ -42,7 +42,7 @@ export function LocaleSwitcher() {
       <SelectTrigger
         aria-label={t("changeLanguage")}
         showIcon={false}
-        className="w-19.5 p-2 rounded-full hover:bg-muted flex items-center justify-center text-brand font-bold"
+        className="flex w-19.5 items-center justify-center rounded-full p-2 font-bold text-brand hover:bg-muted"
       >
         <Globe />
         <SelectValue className="flex-none">
@@ -55,7 +55,7 @@ export function LocaleSwitcher() {
         <SelectGroup className="p-2">
           {routing.locales.map((locale) => (
             <SelectItem
-              className="px-3.5 py-2 rounded-full font-medium"
+              className="rounded-full px-3.5 py-2 font-medium"
               key={locale}
               value={locale}
             >

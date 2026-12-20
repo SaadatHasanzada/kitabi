@@ -44,7 +44,7 @@ export function SectionHeader({
       )}
       <Heading
         className={cn(
-          "mb-3 mt-1 font-bold tracking-[-0.04em] text-brand",
+          "mt-1 mb-3 font-bold tracking-[-0.04em] text-brand",
           lg ? "text-[36px] md:text-[40px]" : "text-[32px]",
           "leading-[1.1] md:leading-[1.3]",
         )}

@@ -38,7 +38,7 @@ export function AccountSheet(profile: Readonly<UserProfile>) {
           />
         }
       />
-      <DrawerContent className="px-6 data-[swipe-direction=down]:rounded-t-[28px] data-[swipe-direction=down]:border-t-0 pb-[env(safe-area-inset-bottom,0px)] shadow-float">
+      <DrawerContent className="px-6 pb-[env(safe-area-inset-bottom,0px)] shadow-float data-[swipe-direction=down]:rounded-t-[28px] data-[swipe-direction=down]:border-t-0">
         <DrawerSwipeHandle className="mb-5 after:bg-brand/15 group-data-[swipe-axis=y]/drawer-popup:after:w-10" />
         <AccountSummary
           {...profile}

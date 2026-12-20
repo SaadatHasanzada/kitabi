@@ -59,10 +59,10 @@ export function LoginForm() {
       <Button
         type="submit"
         size="lg"
-        className="mt-8 w-full flex items-center"
+        className="mt-8 flex w-full items-center"
         disabled={isPending}
       >
-        {isPending && <Loader className="animate-spin size-5" />}
+        {isPending && <Loader className="size-5 animate-spin" />}
         {isPending ? t("signingIn") : t("signIn")}
       </Button>
     </form>

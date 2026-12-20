@@ -14,10 +14,10 @@ export async function SiteHeader() {
 
   return (
     <SectionWrapper as="header" className="w-full pt-8 md:pt-8">
-      <nav className="flex items-center justify-between w-full gap-2 md:gap-8">
+      <nav className="flex w-full items-center justify-between gap-2 md:gap-8">
         <Logo />
-        <NavLinks className="hidden md:flex gap-10" />
-        <div className="flex gap-4 items-center">
+        <NavLinks className="hidden gap-10 md:flex" />
+        <div className="flex items-center gap-4">
           <LocaleSwitcher />
           {profile ? (
             <>

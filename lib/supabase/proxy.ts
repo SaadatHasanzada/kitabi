@@ -12,7 +12,10 @@ import { createServerClient } from "@supabase/ssr";
  * `NextResponse.next()` here — as the standalone Supabase example does — would
  * throw that decision away and break locale routing.
  */
-export async function updateSession(request: NextRequest, response: NextResponse) {
+export async function updateSession(
+  request: NextRequest,
+  response: NextResponse,
+) {
   const supabase = createServerClient(
     process.env.NEXT_PUBLIC_SUPABASE_URL!,
     process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY!,

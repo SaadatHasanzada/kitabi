@@ -24,7 +24,7 @@ export function NavLinks({
 
   return (
     <ul
-      className={`font-bold text-[22px] ${className} ${showIcon ? "text-brand-foreground" : "text-brand"}`}
+      className={`text-[22px] font-bold ${className} ${showIcon ? "text-brand-foreground" : "text-brand"}`}
     >
       {navItems.map(({ id, url, key, icon: Icon }) => {
         const isActive = pathname === url;
@@ -32,7 +32,7 @@ export function NavLinks({
           <li
             key={id}
             className={[
-              "underline decoration-wavy decoration-2 underline-offset-7 decoration-transparent transition-colors duration-300 hover:decoration-current",
+              "underline decoration-transparent decoration-wavy decoration-2 underline-offset-7 transition-colors duration-300 hover:decoration-current",
               itemClassName,
               isActive && activeClassName,
             ]
@@ -41,7 +41,7 @@ export function NavLinks({
           >
             <Link
               onClick={() => onClick?.()}
-              className="flex gap-4 items-center leading-normal"
+              className="flex items-center gap-4 leading-normal"
               href={url}
               aria-current={isActive ? "page" : undefined}
             >

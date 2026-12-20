@@ -34,7 +34,7 @@ export function AccountMenu(profile: Readonly<UserProfile>) {
       />
       <DropdownMenuContent
         sideOffset={14}
-        className="flex flex-col w-62.5 shadow-lg ring-brand/25 p-4 pb-2"
+        className="flex w-62.5 flex-col p-4 pb-2 shadow-lg ring-brand/25"
       >
         <AccountSummary
           {...profile}

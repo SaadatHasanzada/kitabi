@@ -8,8 +8,8 @@ export default async function MyBooksPage() {
   const t = await getTranslations("MyBooksPage");
 
   return (
-    <div className="flex flex-1 w-full flex-col items-center justify-center py-5 md:py-8 px-4 md:px-10 desktop:px-20">
-      <p className="text-brand text-lg">{t("comingSoon")}</p>
+    <div className="flex w-full flex-1 flex-col items-center justify-center px-4 py-5 md:px-10 md:py-8 desktop:px-20">
+      <p className="text-lg text-brand">{t("comingSoon")}</p>
     </div>
   );
 }

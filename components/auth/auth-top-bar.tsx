@@ -8,7 +8,7 @@ interface AuthTopBarProps {
 
 export function AuthTopBar({ className }: AuthTopBarProps) {
   return (
-    <div className={cn("flex justify-between items-center", className)}>
+    <div className={cn("flex items-center justify-between", className)}>
       <Logo />
       <LocaleSwitcher />
     </div>

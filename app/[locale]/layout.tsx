@@ -47,9 +47,9 @@ export default async function RootLayout({
       lang={locale}
       className={`${fraunces.variable} ${caveat.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
+      <body className="flex min-h-full flex-col">
         <NextIntlClientProvider>
-          <div className="max-w-page mx-auto w-full min-h-screen flex">
+          <div className="mx-auto flex min-h-screen w-full max-w-page">
             {children}
           </div>
         </NextIntlClientProvider>

@@ -55,7 +55,7 @@ export function ResetPasswordFlow() {
           className="font-bold"
           onClick={() => sendLink({ email: state.email ?? "" })}
         >
-          {isPending && <Loader className="animate-spin size-5" />}
+          {isPending && <Loader className="size-5 animate-spin" />}
           {resendLabel}
         </Button>
         <Button

@@ -21,7 +21,7 @@ export function StatusPanel({
   return (
     <AuthPanel className="relative overflow-hidden">
       <AuthTopBar className="relative z-10 mb-8" />
-      <div className="max-w-130 flex flex-col gap-10 z-10">
+      <div className="z-10 flex max-w-130 flex-col gap-10">
         {children}
         {backToLogin && (
           <TextLink
@@ -35,7 +35,7 @@ export function StatusPanel({
         )}
       </div>
 
-      <div className="absolute -right-30 -top-35 size-65 rounded-full bg-accent sm:-right-40 sm:size-115"></div>
+      <div className="absolute -top-35 -right-30 size-65 rounded-full bg-accent sm:-right-40 sm:size-115"></div>
       <div className="absolute -bottom-20 -left-17.5 size-35 rounded-full bg-secondary sm:size-55"></div>
     </AuthPanel>
   );
