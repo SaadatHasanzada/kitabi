@@ -23,7 +23,7 @@ export function SearchInput() {
   const [searchQuery, setSearchQuery] = useState("");
 
   return (
-    <InputGroup className="h-auto max-w-140 border-[1.5px] py-1.5 pr-1.5 pl-4.5">
+    <InputGroup className="h-auto border-[1.5px] py-1.5 pr-1.5 pl-4.5 md:max-w-140">
       <InputGroupAddon className="pr-1 pl-0">
         <Search className="size-4.75 text-muted-foreground" />
       </InputGroupAddon>
@@ -49,7 +49,6 @@ export function SearchInput() {
       <InputGroupAddon className="py-0" align="inline-end">
         <InputGroupButton
           className={cn(buttonVariants({ size: "lg" }), "h-11 px-5 font-bold")}
-          variant="secondary"
         >
           {tGeneral("search")}
         </InputGroupButton>

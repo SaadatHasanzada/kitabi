@@ -17,7 +17,7 @@ export function GoogleButton() {
       type="submit"
       variant="outline"
       size="lg"
-      className="w-full items-center gap-3 font-bold text-foreground bg-card"
+      className="w-full items-center gap-3 font-bold text-foreground hover:text-foreground bg-card"
     >
       <Image className="size-5" src={googleIcon} alt="" />
       {t("continueWithGoogle")}
