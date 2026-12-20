@@ -1,10 +1,11 @@
+import { SearchInput } from "@/components/explore/search-input";
 import { SectionHeader } from "@/components/layout/section-header";
 import { SectionWrapper } from "@/components/layout/section-wrapper";
 
 export function ExploreHero() {
   return (
-    <SectionWrapper className="flex flex-col items-center gap-9 desktop:flex-row">
-      <div className="flex flex-col gap-6 desktop:flex-1">
+    <SectionWrapper className="flex flex-col gap-14 desktop:flex-row desktop:gap-4">
+      <div className="flex max-w-140 flex-col gap-6 desktop:max-w-none desktop:flex-1">
         <SectionHeader
           size="lg"
           eyebrow="guestHeroEyebrow"
@@ -12,6 +13,7 @@ export function ExploreHero() {
           description="heroDescription"
           namespace="ExplorePage"
         />
+        <SearchInput />
       </div>
       <div className="relative flex items-center justify-center desktop:flex-1">
         <div

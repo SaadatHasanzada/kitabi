@@ -26,15 +26,15 @@
     "myReadingList": "My reading list",
     "onYourShelf": "on your shelf",
     "readingNow": "reading now",
-    "finished": "finished"
+    "finished": "finished",
+    "searchPlaceholder": "Search by title or author"
   },
   "General": {
     "or": "Or",
     "search": "Search",
     "clearSearch": "Clear search",
     "bookDataFromOpenLib": "Book data from Open Library.",
-    "searchTitlesFromOpenLib": "Search millions of titles from Open Library and keep every one you meant to get to in a single place.",
-    "searchPlaceholder": "Search by title or author"
+    "searchTitlesFromOpenLib": "Search millions of titles from Open Library and keep every one you meant to get to in a single place."
   },
   "Auth": {
     "signIn": "Sign in",
