@@ -1,3 +1,5 @@
+import { unstable_cache } from "next/cache";
+
 import { createClient } from "@supabase/supabase-js";
 
 import "server-only";
@@ -44,17 +46,27 @@ function toFeaturedBook(row: FeaturedBookRow): FeaturedBook {
   };
 }
 
-export async function getFeaturedBooks(): Promise<FeaturedBook[]> {
-  const { data, error } = await supabase
-    .from("featured_books")
-    .select("title,author,image_path")
-    .eq("is_active", true)
-    .order("id");
+const getActiveRows = unstable_cache(
+  async (): Promise<FeaturedBookRow[]> => {
+    const { data, error } = await supabase
+      .from("featured_books")
+      .select("title,author,image_path")
+      .eq("is_active", true)
+      .order("id");
 
-  if (error) {
+    if (error) throw error;
+    return data;
+  },
+  ["featured-books"],
+  { revalidate: 3600, tags: ["featured-books"] },
+);
+
+export async function getFeaturedBooks(): Promise<FeaturedBook[]> {
+  try {
+    const rows = await getActiveRows();
+    return pickWeeklyBooks(rows).map(toFeaturedBook);
+  } catch (error) {
     console.error("Error fetching featured books:", error);
     return [];
   }
-
-  return pickWeeklyBooks(data).map(toFeaturedBook);
 }
